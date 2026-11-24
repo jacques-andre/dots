@@ -1,0 +1,2 @@
+*/15 * * * * /Users/jacques/scripts/clean_up > /dev/null 2>&1
+
