@@ -1,0 +1,7 @@
+--restrict-filenames
+-o "%(title).80s[%(id)s].%(ext)s"
+
+--sleep-requests 1
+--sleep-interval 5
+--max-sleep-interval 15
+--retries 10
