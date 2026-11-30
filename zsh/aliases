@@ -1,0 +1,22 @@
+# vim
+alias v="nvim"
+alias vi="nvim"
+alias vim="nvim"
+
+# python
+alias py3="python3"
+
+# dirs
+alias reload="source $HOME/.zshrc"
+alias dt="cd $HOME/Desktop"
+
+# ls
+alias ls="ls -ltr --color"
+
+# copy
+alias pbcopy="wl-copy"
+alias pbpaste="wl-paste"
+
+# git
+alias g="git"
+alias fetchpull="git fetch && git pull"

@@ -1,0 +1,4 @@
+[font]
+normal = { family = "Jetbrains Mono NL", style = "Regular" }
+size = 16
+builtin_box_drawing = true 
