@@ -20,3 +20,6 @@ alias pbpaste="wl-paste"
 # git
 alias g="git"
 alias fetchpull="git fetch && git pull"
+
+# disk
+alias disk_space="df -h /"
