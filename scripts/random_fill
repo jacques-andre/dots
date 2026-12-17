@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+import argparse
+import subprocess
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--passes", help="number of passes", default=3, type=int)
+    args = parser.parse_args()
+
+    for i in range(0, args.passes):
+        print(f"filling... {i}")
+        fill()
+
+def fill():
+    try:
+        result = subprocess.run(["dd", "if=/dev/urandom", "of=fill_file", "status=progress"], capture_output=True)
+        result = subprocess.run(["rm", "-fv", "./fill_file"], capture_output=True)
+    except Exception as e:
+        print(e)
+
+main()
