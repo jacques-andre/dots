@@ -23,3 +23,16 @@ alias fetchpull="git fetch && git pull"
 
 # disk
 alias disk_space="df -h /"
+
+# docker
+clean_docker() {
+  docker rm -vf $(docker ps -aq) 
+  docker rmi -f $(docker images -aq) 
+  docker system prune --volumes --all -f 
+}
+
+# dates
+DATE() {
+  date +"%d-%m-%Y-t%H-%M-%S"
+}
+
